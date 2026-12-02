@@ -1,5 +1,11 @@
 # ckb-contract-flow-html
 
+> **本仓库已归档。** 项目已迁移至 [RetricSu/community-scripts](https://github.com/RetricSu/community-scripts)，请到那里继续使用和贡献。
+> 在线入口：[https://retricsu.github.io/community-scripts/](https://retricsu.github.io/community-scripts/)
+>
+> **This repository has been archived.** Development continues at [RetricSu/community-scripts](https://github.com/RetricSu/community-scripts).
+> Live portal: [https://retricsu.github.io/community-scripts/](https://retricsu.github.io/community-scripts/)
+
 [中文](#中文) | [English](#english)
 
 ---
