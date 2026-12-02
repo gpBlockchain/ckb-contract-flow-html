@@ -18,12 +18,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: node --test tests/*.test.js
       - id: pages
         uses: actions/configure-pages@v5
-      - run: node gen.js --all out && node scripts/check.js
-        env:
-          SITE_URL: ${{ steps.pages.outputs.base_url }} # absolute links in llms.txt / <id>.md / decode-tx.js
+      # Archived: publish path-preserving redirects to RetricSu/community-scripts.
+      - run: node scripts/build-moved-pages.js
       - uses: actions/upload-pages-artifact@v3
         with:
           path: out
